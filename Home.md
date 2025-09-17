@@ -1,8 +1,5 @@
 readme.res
 
-![2024-11-23 18-59-25 2024-11-23 19_01_04](https://github.com/user-attachments/assets/8ed1bcf6-8de0-4f85-a629-5b40a2aae4da)
 
+https://github.com/user-attachments/assets/3444ee30-e44c-4c54-be00-1c299070a8ee
 
-
-// Example 
-[ACFancyButtonExample-iOS.zip](https://github.com/user-attachments/files/17878726/ACFancyButtonExample-iOS.zip)
